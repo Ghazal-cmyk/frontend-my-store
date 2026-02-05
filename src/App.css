@@ -1,0 +1,65 @@
+button{
+
+
+  background-color: rgb(172, 161, 114);
+  color: white;
+}
+button:hover{
+
+
+background-color: rgb(37, 89, 93);
+color: black;
+
+
+}
+.buttonadmin{
+
+  border-radius: 10px;
+  background-color: #ef4444;
+}
+.produvtnav{
+background-color: rgb(164, 152, 137) ;
+line-height: 50px;
+  border-radius: 10px;
+
+
+
+}
+
+.borders-one{
+
+
+
+  background-color: rgb(167, 158, 129);
+  width: 500px;
+  margin: 30px;
+  padding: 30px;
+ 
+}
+/* styles.css */
+.btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  color: #000;
+  background-color: #e5e7eb; /* default gray */
+  transition: background-color 0.1s, color 0.2s;
+  margin: 10px;
+  padding: 10px;
+}
+
+.btn.active-in-progress {
+  background-color: #16a34a; /* أزرق */
+  color: #fff;
+}
+
+.btn.active-delivered {
+  background-color: #16a34a; /* أخضر */
+  color: #fff;
+}
+
+.btn.active-rejected {
+  background-color: #16a34a; /* أحمر */
+  color: #fff;
+}

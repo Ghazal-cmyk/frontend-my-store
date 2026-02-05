@@ -1,0 +1,50 @@
+body,
+html {
+
+
+
+    width: 100%;
+
+    /* صف علوي، محتوى، فوتر */
+}
+
+
+footer {
+
+    background: "linear-gradient(135deg, rgba(45, 37, 32, 0.95) 0%, rgba(61, 48, 36, 0.95) 100%)";
+
+    width: 100%;
+    line-height: 100px;
+    margin: 0;
+    padding: 10px;
+    color: rgb(234, 224, 224);
+    position: relative;
+    bottom: 0;
+    left: 0;
+
+
+
+
+
+
+
+
+
+}
+
+a {
+
+
+    display: block;
+    line-height: 30px;
+    color: rgb(234, 224, 224);
+
+
+}
+
+a:hover {
+
+    color: rgb(0, 0, 0);
+
+
+}
